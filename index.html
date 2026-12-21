@@ -372,7 +372,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="chev w-3.5 h-3.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
             </button>
             <div id="dd-events" class="nav-dropdown hidden absolute left-0 top-full mt-3 w-56 bg-white rounded-2xl shadow-lg border border-brand-cream py-2">
-              <a href="#events" data-nav="events" class="nav-dd-link block px-4 py-2.5 rounded-lg text-sm">ウェビナーシリーズ</a>
+              <a href="#events" data-nav="events" class="nav-dd-link block px-4 py-2.5 rounded-lg text-sm">ウェビナーアーカイブ</a>
               <a href="#media" data-nav="media" class="nav-dd-link block px-4 py-2.5 rounded-lg text-sm">メディア・コンテンツ</a>
             </div>
           </li>
@@ -508,20 +508,6 @@
       </a>
     </div>
   
-    <!-- 2.5 告知バー（最新1件・なければこのブロックごと削除） -->
-    <a href="#vol3"
-       class="group mt-8 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-5 bg-brand-beige/25 hover:bg-brand-beige/40 border border-brand-beige/70 rounded-2xl sm:rounded-full px-5 sm:px-7 py-4 transition">
-      <span class="shrink-0 flex items-center gap-3">
-        <span class="bg-brand-orange text-white text-[10px] font-bold tracking-widest px-2.5 py-1 rounded-lg whitespace-nowrap">NEW</span>
-        <time class="text-sm font-bold text-brand-dark/60">2026.09.15</time>
-      </span>
-      <span class="flex-1 min-w-0">
-        <span class="block text-xs sm:text-sm font-bold text-brand-dark/60"><budoux-ja>第3回ゲスト　木内文昭氏（株式会社マクアケ 代表取締役）</budoux-ja></span>
-        <span class="block mt-1 text-sm sm:text-base font-bold text-brand-dark text-pretty"><budoux-ja>「『自らの強みとらしさ』を見つめ、自分たちにしか作れない・作りたいものを『顧客理解や対話』とともにつくる」</budoux-ja></span>
-        <span class="block mt-1 text-xs sm:text-sm font-bold text-brand-green">2026年12月14日（月）開催</span>
-      </span>
-      <span class="shrink-0 text-sm font-bold text-brand-green">詳しく見る →</span>
-    </a>
   </div>
 </section>
 
@@ -785,65 +771,73 @@
 <!-- 7. イベント（ここからメディアまでが「イベント」） -->
 <section id="events" class="bg-white py-20 sm:py-24">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    <h2 class="text-xl sm:text-2xl md:text-3xl font-bold text-center text-brand-dark">ウェビナーシリーズ</h2>
-
-    <!-- 次回予告（開催後は「LATEST」の位置へ移し、この枠は次の回に差し替える） -->
-    <article id="vol3" class="mt-10 scroll-mt-28 lg:scroll-mt-20 rounded-2xl border-2 border-brand-green/25 bg-brand-green/5 p-6 sm:p-8">
-      <div class="flex flex-wrap items-center gap-3">
-        <span class="bg-brand-orange text-white text-xs font-bold px-3 py-1 rounded-lg whitespace-nowrap">第3回 開催予定</span>
-        <span class="text-sm font-bold text-brand-dark/60">次回予定ゲスト</span>
-      </div>
-      <div class="mt-4 flex items-center gap-4">
-        <img src="./images/guest-kiuchi.jpg" alt="木内 文昭 氏" loading="lazy"
-             class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl object-cover shrink-0" />
-        <div>
-          <p class="font-bold text-lg sm:text-xl text-brand-dark text-pretty"><budoux-ja>木内 文昭</budoux-ja><span class="whitespace-nowrap">（きうち ふみあき）氏</span></p>
-          <p class="text-sm sm:text-base font-bold text-brand-green text-pretty">株式会社マクアケ 代表取締役</p>
-        </div>
-      </div>
-      <h3 class="text-pretty mt-4 text-lg sm:text-xl font-bold text-brand-dark"><budoux-ja>第3回「『自らの強みとらしさ』を見つめ、自分たちにしか作れない・作りたいものを『顧客理解や対話』とともにつくる」</budoux-ja></h3>
-      <p class="mt-3 font-bold text-brand-green text-pretty">2026年12月14日（月） 18:30〜20:00</p>
-      <a href="https://maps.app.goo.gl/3b4Pd7STmqoHCtubA" target="_blank" rel="noopener"
-         class="mt-1.5 inline-flex items-center gap-1.5 text-sm text-brand-dark/70 hover:text-brand-green transition">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4 shrink-0" aria-hidden="true">
-          <path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/>
-          <circle cx="12" cy="10" r="2.5"/>
-        </svg>
-        <budoux-ja>GOCONC（京都リサーチパーク10号館1F）</budoux-ja>
-      </a>
-      <ul class="mt-5 space-y-3 text-sm leading-relaxed">
-        <li class="flex gap-3">
-          <span class="mt-[7px] shrink-0 w-1.5 h-1.5 rounded-full bg-brand-green" aria-hidden="true"></span>
-          <span class="text-pretty text-brand-dark/60"><budoux-ja>リクルートグループ、BtoBマーケティング会社を経て、<span class="font-bold text-brand-green">2009年にサイバーエージェントへ入社</span></budoux-ja></span>
-        </li>
-        <li class="flex gap-3">
-          <span class="mt-[7px] shrink-0 w-1.5 h-1.5 rounded-full bg-brand-green" aria-hidden="true"></span>
-          <span class="text-pretty text-brand-dark/60"><budoux-ja><span class="font-bold text-brand-green">2013年に株式会社マクアケを共同創業。</span>新規事業開発や上場準備などを担い、<span class="font-bold text-brand-green">2024年に代表取締役へ就任</span></budoux-ja></span>
-        </li>
-        <li class="flex gap-3">
-          <span class="mt-[7px] shrink-0 w-1.5 h-1.5 rounded-full bg-brand-orange" aria-hidden="true"></span>
-          <span class="text-pretty text-brand-dark/60"><budoux-ja><span class="font-bold text-brand-orange">「Makuake」</span>を通じて、作り手の新しい<span class="font-bold text-brand-orange">「モノ」</span>や<span class="font-bold text-brand-orange">「体験」</span>と、それを応援したい生活者との出会いを創出</budoux-ja></span>
-        </li>
-        <li class="flex gap-3">
-          <span class="mt-[7px] shrink-0 w-1.5 h-1.5 rounded-full bg-brand-orange" aria-hidden="true"></span>
-          <span class="text-pretty text-brand-dark/60"><budoux-ja>生活者の反応や声を商品開発に活かし、仮説検証から一般販売・定番化までつなげる<span class="font-bold text-brand-orange">「共創型のものづくり」</span>を推進</budoux-ja></span>
-        </li>
-      </ul>
-      <div class="mt-6 flex flex-wrap items-center gap-3">
-        <span class="inline-flex items-center bg-gray-200 text-gray-600 font-bold px-5 py-2.5 rounded-lg text-sm whitespace-nowrap">Peatixで近日公開予定</span>
-        <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E7%AC%AC3%E5%9B%9E%E3%80%8C%E3%80%8E%E8%87%AA%E3%82%89%E3%81%AE%E5%BC%B7%E3%81%BF%E3%81%A8%E3%82%89%E3%81%97%E3%81%95%E3%80%8F%E3%82%92%E8%A6%8B%E3%81%A4%E3%82%81%E3%80%81%E8%87%AA%E5%88%86%E3%81%9F%E3%81%A1%E3%81%AB%E3%81%97%E3%81%8B%E4%BD%9C%E3%82%8C%E3%81%AA%E3%81%84%E3%83%BB%E4%BD%9C%E3%82%8A%E3%81%9F%E3%81%84%E3%82%82%E3%81%AE%E3%82%92%E3%80%8E%E9%A1%A7%E5%AE%A2%E7%90%86%E8%A7%A3%E3%82%84%E5%AF%BE%E8%A9%B1%E3%80%8F%E3%81%A8%E3%81%A8%E3%82%82%E3%81%AB%E3%81%A4%E3%81%8F%E3%82%8B%E3%80%8D&amp;dates=20261214T093000Z%2F20261214T110000Z&amp;details=%E3%82%B2%E3%82%B9%E3%83%88%EF%BC%9A%E6%9C%A8%E5%86%85%20%E6%96%87%E6%98%AD%20%E6%B0%8F%EF%BC%88%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%9E%E3%82%AF%E3%82%A2%E3%82%B1%20%E4%BB%A3%E8%A1%A8%E5%8F%96%E7%B7%A0%E5%BD%B9%EF%BC%89%0A%E4%BC%9A%E5%A0%B4%EF%BC%9AGOCONC%EF%BC%88%E4%BA%AC%E9%83%BD%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81%E3%83%91%E3%83%BC%E3%82%AF10%E5%8F%B7%E9%A4%A81F%EF%BC%89%0A%E8%A9%B3%E7%B4%B0%E3%83%BB%E3%81%8A%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF%E3%81%AFPeatix%E3%81%A7%E8%BF%91%E6%97%A5%E5%85%AC%E9%96%8B%E4%BA%88%E5%AE%9A%E3%81%A7%E3%81%99%E3%80%82%0Ahttps%3A%2F%2Fmonozukuri-movement.vercel.app%2F%23vol3&amp;location=GOCONC%EF%BC%88%E4%BA%AC%E9%83%BD%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81%E3%83%91%E3%83%BC%E3%82%AF10%E5%8F%B7%E9%A4%A81F%EF%BC%89%E4%BA%AC%E9%83%BD%E5%BA%9C%E4%BA%AC%E9%83%BD%E5%B8%82%E4%B8%8B%E4%BA%AC%E5%8C%BA%E4%B8%AD%E5%A0%82%E5%AF%BA%E7%B2%9F%E7%94%B0%E7%94%BA91" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-brand-green hover:bg-emerald-800 text-white font-bold px-5 py-2.5 rounded-full transition shadow-sm text-sm whitespace-nowrap">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Googleカレンダーに追加
-        </a>
-        <a href="./events/vol3.ics" class="inline-flex items-center gap-2 bg-brand-green hover:bg-emerald-800 text-white font-bold px-5 py-2.5 rounded-full transition shadow-sm text-sm whitespace-nowrap">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Appleカレンダーに追加
-        </a>
-      </div>
-    </article>
+    <h2 class="text-xl sm:text-2xl md:text-3xl font-bold text-center text-brand-dark">ウェビナーアーカイブ</h2>
 
     <!-- 過去の開催：終わった回はここへ（新しい回が上） -->
-    <div class="mt-14">
-      <h3 class="text-sm font-bold tracking-widest text-brand-dark/50">ARCHIVE</h3>
-      <div class="mt-4 border-t border-brand-cream">
+    <div class="mt-10">
+      <div class="border-t border-brand-cream">
+
+        <!-- 第3回 -->
+        <div id="vol3" class="scroll-mt-28 lg:scroll-mt-20 flex flex-col sm:flex-row sm:items-start gap-4 sm:gap-6 py-6 border-b border-brand-cream">
+          <a href="./images/grareco-vol3/1.jpg" target="_blank" rel="noopener" class="shrink-0">
+            <img src="./images/grareco-vol3/1.jpg" alt="第3回ウェビナー グラフィックまとめ 1/7"
+                 loading="lazy" class="w-20 h-20 rounded-lg object-cover object-top" />
+          </a>
+          <div class="flex-1 min-w-0">
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="bg-brand-beige text-white text-[10px] font-bold px-2.5 py-1 rounded-lg whitespace-nowrap">第3回 終了</span>
+              <time class="text-sm font-bold text-brand-dark/60">2026.12.14</time>
+            </div>
+            <p class="mt-1.5 font-bold text-brand-dark text-pretty"><budoux-ja>第3回 未来をつくる ものづくりムーブメント</budoux-ja></p>
+            <p class="text-sm text-brand-dark/70 text-pretty"><budoux-ja>ゲスト講演「『自らの強みとらしさ』を見つめ、自分たちにしか作れない・作りたいものを『顧客理解や対話』とともにつくる」— 木内 文昭 氏（株式会社マクアケ 代表取締役）</budoux-ja></p>
+
+            <details class="group mt-3">
+              <summary class="cursor-pointer inline-flex items-center gap-1.5 text-sm font-bold text-brand-green hover:text-brand-orange transition">
+                グラフィックまとめを見る（全7枚）
+                <span class="transition-transform group-open:rotate-180" aria-hidden="true">▼</span>
+              </summary>
+              <div class="mt-4 grid grid-cols-3 sm:grid-cols-7 gap-2 sm:gap-3">
+                <a href="./images/grareco-vol3/1.jpg" target="_blank" rel="noopener" class="block rounded-lg overflow-hidden shadow-sm hover:shadow-md transition">
+                  <img src="./images/grareco-vol3/1.jpg" alt="第3回ウェビナー グラフィックまとめ 1/7" loading="lazy" class="w-full h-auto" />
+                </a>
+                <a href="./images/grareco-vol3/2.jpg" target="_blank" rel="noopener" class="block rounded-lg overflow-hidden shadow-sm hover:shadow-md transition">
+                  <img src="./images/grareco-vol3/2.jpg" alt="第3回ウェビナー グラフィックまとめ 2/7" loading="lazy" class="w-full h-auto" />
+                </a>
+                <a href="./images/grareco-vol3/3.jpg" target="_blank" rel="noopener" class="block rounded-lg overflow-hidden shadow-sm hover:shadow-md transition">
+                  <img src="./images/grareco-vol3/3.jpg" alt="第3回ウェビナー グラフィックまとめ 3/7" loading="lazy" class="w-full h-auto" />
+                </a>
+                <a href="./images/grareco-vol3/4.jpg" target="_blank" rel="noopener" class="block rounded-lg overflow-hidden shadow-sm hover:shadow-md transition">
+                  <img src="./images/grareco-vol3/4.jpg" alt="第3回ウェビナー グラフィックまとめ 4/7" loading="lazy" class="w-full h-auto" />
+                </a>
+                <a href="./images/grareco-vol3/5.jpg" target="_blank" rel="noopener" class="block rounded-lg overflow-hidden shadow-sm hover:shadow-md transition">
+                  <img src="./images/grareco-vol3/5.jpg" alt="第3回ウェビナー グラフィックまとめ 5/7" loading="lazy" class="w-full h-auto" />
+                </a>
+                <a href="./images/grareco-vol3/6.jpg" target="_blank" rel="noopener" class="block rounded-lg overflow-hidden shadow-sm hover:shadow-md transition">
+                  <img src="./images/grareco-vol3/6.jpg" alt="第3回ウェビナー グラフィックまとめ 6/7" loading="lazy" class="w-full h-auto" />
+                </a>
+                <a href="./images/grareco-vol3/7.jpg" target="_blank" rel="noopener" class="block rounded-lg overflow-hidden shadow-sm hover:shadow-md transition">
+                  <img src="./images/grareco-vol3/7.jpg" alt="第3回ウェビナー グラフィックまとめ 7/7" loading="lazy" class="w-full h-auto" />
+                </a>
+              </div>
+            </details>
+
+            <div class="mt-3 flex flex-wrap gap-2">
+              <a href="https://peatix.com/event/5249691" target="_blank" rel="noopener"
+                 class="inline-flex items-center gap-1.5 bg-brand-green hover:bg-emerald-800 text-white text-sm font-bold px-4 py-2 rounded-full transition shadow-sm whitespace-nowrap">
+                イベントページ
+                <span aria-hidden="true">→</span>
+              </a>
+              <a href="https://www.youtube.com/live/mwr9cRAcqqQ" target="_blank" rel="noopener"
+                 class="inline-flex items-center gap-1.5 bg-[#C0392B] hover:bg-[#A03325] text-white text-sm font-bold px-4 py-2 rounded-full transition shadow-sm whitespace-nowrap">
+                <svg viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4" aria-hidden="true">
+                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                </svg>
+                YouTube
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
 
         <!-- 第2回 -->
         <div class="flex flex-col sm:flex-row sm:items-start gap-4 sm:gap-6 py-6 border-b border-brand-cream">
@@ -1051,6 +1045,28 @@
     </p>
 
     <ul class="mt-12 bg-white rounded-2xl shadow-sm divide-y divide-brand-cream overflow-hidden">
+      <li class="text-pretty">
+        <a href="https://www.youtube.com/live/mwr9cRAcqqQ" target="_blank" rel="noopener"
+           class="group flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6 px-6 sm:px-8 py-5 hover:bg-brand-beige/20 transition">
+          <span class="shrink-0 flex items-center gap-3 sm:w-44">
+            <time class="text-sm font-bold text-brand-dark/60">2026.12.14</time>
+            <span class="text-[10px] font-bold tracking-wider px-2.5 py-1 rounded-lg bg-brand-orange/10 text-brand-orange whitespace-nowrap">お知らせ</span>
+          </span>
+          <span class="flex-1 text-sm sm:text-base font-bold text-brand-dark group-hover:text-brand-green transition"><budoux-ja>第3回（ゲスト：株式会社マクアケ 木内文昭氏）を開催しました。アーカイブをYouTubeで公開中です</budoux-ja></span>
+          <span class="hidden sm:inline shrink-0 text-brand-dark/40 group-hover:text-brand-green transition" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li class="text-pretty">
+        <a href="https://prtimes.jp/main/html/rd/p/000000039.000036632.html" target="_blank" rel="noopener"
+           class="group flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6 px-6 sm:px-8 py-5 hover:bg-brand-beige/20 transition">
+          <span class="shrink-0 flex items-center gap-3 sm:w-44">
+            <time class="text-sm font-bold text-brand-dark/60">2026.11.12</time>
+            <span class="text-[10px] font-bold tracking-wider px-2.5 py-1 rounded-lg bg-brand-orange/10 text-brand-orange whitespace-nowrap">お知らせ</span>
+          </span>
+          <span class="flex-1 text-sm sm:text-base font-bold text-brand-dark group-hover:text-brand-green transition"><budoux-ja>【PR TIMES】第3回「未来をつくる ものづくりムーブメント」を開催！ゲストは株式会社マクアケ 代表取締役 木内文昭氏</budoux-ja></span>
+          <span class="hidden sm:inline shrink-0 text-brand-dark/40 group-hover:text-brand-green transition" aria-hidden="true">→</span>
+        </a>
+      </li>
       <li class="text-pretty">
         <a href="https://www.krp.co.jp/goconc-event/detail/5626.html" target="_blank" rel="noopener"
            class="group flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6 px-6 sm:px-8 py-5 hover:bg-brand-beige/20 transition">
